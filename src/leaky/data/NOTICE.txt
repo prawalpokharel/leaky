@@ -1,0 +1,8 @@
+cities.tsv.gz, countries.tsv
+    City and country names, positions and populations from GeoNames
+    (https://www.geonames.org), licensed under Creative Commons Attribution 4.0
+    (https://creativecommons.org/licenses/by/4.0/). Reduced to five columns.
+
+land.bin
+    A quarter-degree land/sea bitmap derived from the NOAA GLOBE elevation
+    dataset (public domain) through the global-land-mask package (MIT).
