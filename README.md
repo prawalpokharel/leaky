@@ -226,7 +226,7 @@ python3 -m pipx ensurepath
 4. Close the Terminal window and open a new one, then paste:
 
 ```bash
-pipx install https://github.com/prawalpokharel/leaky/archive/refs/heads/master.zip
+pipx install https://github.com/prawalpokharel/leaky/archive/refs/heads/main.zip
 ```
 
 5. Type `leaky ` (with a space after it), drag a photo from Finder into the window, and press `Return`.
